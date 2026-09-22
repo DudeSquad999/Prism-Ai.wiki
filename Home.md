@@ -1,42 +1,23 @@
-# 💎 Prism-Ai Technical Wiki
+# Welcome to the Prism-Ai Wiki
 
-Welcome to the definitive developer documentation for **Prism-Ai**—a lightweight, extensible Python framework engineered to bridge **Neural AI Models**, **Knowledge Graph Triple Stores**, and **Deterministic First-Order Logic Engines**.
+**Prism-Ai** is an open-source, offline neurosymbolic AI engine designed for private, local execution on everyday hardware. The project replaces cloud-based AI subscriptions with a portable, self-contained architecture that combines neural language parsing with deterministic symbolic reasoning.
 
 ---
 
-## 🔬 Core Mission & Problem Statement
+## 🌟 Key Pillars & Capabilities
 
-Modern Large Language Models (LLMs) demonstrate impressive language fluency, but they lack formal reasoning mechanisms. They are prone to:
-1. **Factual Hallucination**: Generating plausible-sounding statements that contradict established ground truth.
-2. **Nondeterministic Logic**: Failing consistently on multi-step deduction, rule inheritance, and constraint checking.
-3. **Opaque Black-Box Reasoning**: Providing outputs without verifiable proof paths or audit trails.
+* **Local & Private Execution**: Runs completely offline on standard consumer hardware, preserving user privacy without sending data to third-party cloud APIs.
+* **Neurosymbolic Fusion**: Blends statistical language capabilities with structured logic to achieve reliable, stateful reasoning.
+* **Zero-Hallucination Architecture**: Leverages formal logic and truth maintenance to prevent ungrounded or fabricated outputs.
+* **Real-Time Belief Revision**: Dynamically updates graph memory and resolves logical contradictions during ongoing interactions.
 
-**Prism-Ai** provides a neurosymbolic guardrail layer. It ingests neural-extracted statements, grounds them in an indexed **Knowledge Graph**, and verifies them against **Horn-clause First-Order Logic Rules**, producing verified conclusions backed by step-by-step audit proofs.
+---
 
-```text
-                                  ┌───────────────────────────────┐
-                                  │    Neural Perception Layer    │
-                                  │   (LLM Extraction / Prompt)   │
-                                  └──────────────┬────────────────┘
-                                                 │ Extract Triples
-                                                 ▼
-┌──────────────────────────────┐  ┌───────────────────────────────┐
-│     Rule Base Repository     │  │   Knowledge Graph Store       │
-│  Horn Clauses: P1 ∧ P2 ⟹ C  │  │   Indexed Triples (S, P, O)   │
-└──────────────┬───────────────┘  └──────────────┬────────────────┘
-               │                                 │
-               └────────────────┬────────────────┘
-                                │ Unified Forward-Chaining
-                                ▼
-                 ┌───────────────────────────────┐
-                 │     Symbolic Logic Engine     │
-                 │   - Variable Unification      │
-                 │   - Proof Path Derivation     │
-                 └──────────────┬────────────────┘
-                                │
-                                ▼
-                 ┌───────────────────────────────┐
-                 │  Deterministic Proof Trace    │
-                 │  - Status: VERIFIED / UNPROVEN│
-                 │  - Audit Logs & Step Lineage  │
-                 └───────────────────────────────┘
+## 📚 Wiki Navigation
+
+| Page | Content Overview |
+|---|---|
+| **[[Architecture]]** | Deep dive into the neural parser, triple store, TMS, and logical inference engine |
+| **[[Getting Started\|Getting-Started]]** | System requirements, environment preparation, and execution overview |
+| **[[Configuration]]** | Complete reference for knowledge store, truth engine, and memory parameters |
+| **[[Troubleshooting]]** | Diagnosing and resolving graph conflicts, memory pressure, and state issues |
