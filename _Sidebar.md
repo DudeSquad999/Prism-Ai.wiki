@@ -18,4 +18,4 @@
 - [Source Code](https://github.com/DudeSquad999/Prism-Ai)
 - [Report a Bug](https://github.com/DudeSquad999/Prism-Ai/issues)
 - [Pull Requests](https://github.com/DudeSquad999/Prism-Ai/pulls)
-- [Contact Me](mailto:aakgaming2011@gmail.com)
+- **Email:** [aakgaming2011@gmail.com](mailto:aakgaming2011@gmail.com)
