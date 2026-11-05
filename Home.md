@@ -2,6 +2,8 @@
 
 > **AI research and LaTeX writing for Windows.** Organize research with Prism Chat, develop papers in Prism Studio, and choose a local Ollama model or a supported cloud provider.
 
+![Prism AI — a workspace for research and writing](https://raw.githubusercontent.com/DudeSquad999/Prism-Ai/Main/prism-banner.png)
+
 | Try it now | Get the Windows apps |
 |---|---|
 | [Open the interactive browser demo](https://dudesquad999.github.io/Prism-Ai/) — no install or account | [Download the latest release](https://github.com/DudeSquad999/Prism-Ai/releases/latest) |
@@ -25,6 +27,16 @@ Use Chat to organize research projects, conversations, source material, and Mark
 ### Prism Studio
 
 Use Studio to write and revise LaTeX papers and presentations, manage references, and compile PDFs. Review suggested edits and check the compiled document before relying on it.
+
+## See the workspace
+
+The following supplied v7.1 images are **illustrative previews**, not verified screenshots of the 3.1.0 release. Actual screens and features may differ.
+
+| Prism Chat · research preview | Prism Studio · writing preview |
+|---|---|
+| [![Prism Chat research workspace, supplied v7.1 preview](https://raw.githubusercontent.com/DudeSquad999/Prism-Ai/Main/docs/screenshots/v71_chat_1440x900_dark.png)](https://raw.githubusercontent.com/DudeSquad999/Prism-Ai/Main/docs/screenshots/v71_chat_1440x900_dark.png) | [![Prism Studio LaTeX workspace, supplied v7.1 preview](https://raw.githubusercontent.com/DudeSquad999/Prism-Ai/Main/docs/screenshots/v71_studio_1440x900_dark.png)](https://raw.githubusercontent.com/DudeSquad999/Prism-Ai/Main/docs/screenshots/v71_studio_1440x900_dark.png) |
+
+Browse the [full screenshot gallery](Screenshots) or read the [3.1.0 release notes](https://github.com/DudeSquad999/Prism-Ai/releases/tag/v3.1.0) for confirmed release information.
 
 ## AI and privacy
 

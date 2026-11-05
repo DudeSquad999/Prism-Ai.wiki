@@ -3,6 +3,7 @@
 - [[Home]]
 - [[Getting Started|Getting Started]]
 - [[Architecture]]
+- [[Screenshots]]
 - [[FAQ]]
 - [[Development Roadmap]]
 - [[Contributing]]
