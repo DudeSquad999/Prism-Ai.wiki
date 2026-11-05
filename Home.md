@@ -1,72 +1,42 @@
-# Prism-Ai
+# Prism AI
 
-> **Project status:** 🧪 Early working prototype and active research project  
-> **Last updated:** September 2026  
-> **Repository:** [DudeSquad999/Prism-Ai](https://github.com/DudeSquad999/Prism-Ai)
+> **AI research and LaTeX writing for Windows.** Organize research with Prism Chat, develop papers in Prism Studio, and choose a local Ollama model or a supported cloud provider.
 
-Prism-Ai is a student-built **neurosymbolic AI engine**: a project that combines language understanding with explicit logical reasoning, a knowledge graph, contradiction detection, and persistent memory.
+| Try it now | Get the Windows apps |
+|---|---|
+| [Open the interactive browser demo](https://dudesquad999.github.io/Prism-Ai/) — no install or account | [Download the latest release](https://github.com/DudeSquad999/Prism-Ai/releases/latest) |
 
-The goal is to explore a more transparent kind of AI system—one that can extract facts from language, store them in a structured graph, track where those facts came from, recognize when they conflict, and explain why it currently believes something.
+The demo is a product preview: it uses fictional sources and scripted replies, saves only in your browser, and does not connect to AI or search the web. For live AI and the full desktop workflows, install the Windows release.
 
-> **Author note:** I used AI to help organize and write parts of this documentation because I am dyslexic. The coding, extraction logic, graph setup, truth-maintenance ideas, research direction, and project concepts are my own work. AI helped turn my ideas into clearer writing.  
->
-> I am a student building this in my free time. The project is still growing, and I welcome constructive feedback, corrections, issues, and ideas.
+## Choose your starting point
 
-## What Prism-Ai is exploring
+- **New to Prism?** Follow [Getting Started](Getting-Started).
+- **Installing the Windows apps?** Use the [current installation guide](https://github.com/DudeSquad999/Prism-Ai/blob/Main/docs/installation.md).
+- **Want to try it without installing?** Read about the [browser demo](https://github.com/DudeSquad999/Prism-Ai/blob/Main/docs/browser-demo.md).
+- **Setting up local AI?** See [Ollama and local models](https://github.com/DudeSquad999/Prism-Ai/blob/Main/docs/local-models.md).
+- **Looking for confirmed features?** Check the [3.1.0 release notes](https://github.com/DudeSquad999/Prism-Ai/blob/Main/CHANGELOG.md).
 
-Prism-Ai is designed around a simple idea:
+## The two apps
 
-- Use a language model or language-processing component to understand text.
-- Extract structured facts from that text.
-- Store those facts as relationships in a knowledge graph.
-- Check new facts against existing beliefs.
-- Mark conflicts, preserve history, and update beliefs when better evidence arrives.
-- Use graph-based reasoning to produce more grounded, explainable responses.
+### Prism Chat
 
-## Current prototype capabilities
+Use Chat to organize research projects, conversations, source material, and Markdown notes. Retrieved material and AI answers can be incomplete or incorrect; inspect sources and verify important claims.
 
-The current prototype includes or explores:
+### Prism Studio
 
-- Fact extraction from natural language into triples.
-- Knowledge-graph storage using Python and NetworkX.
-- Basic contradiction detection.
-- A truth-maintenance approach for replacing or deactivating conflicting facts.
-- Confidence scores from `0.0` to `1.0`.
-- Fact metadata such as source, timestamp, and active/inactive state.
-- Real-time belief updates without retraining a language model.
-- Early documentation of the architecture and roadmap.
+Use Studio to write and revise LaTeX papers and presentations, manage references, and compile PDFs. Review suggested edits and check the compiled document before relying on it.
 
-## Important limitations
+## AI and privacy
 
-Prism-Ai is an experimental prototype. It does **not** guarantee that stored facts are true.
-
-The system is only as reliable as:
-
-- The text it receives.
-- The extraction logic that converts text into facts.
-- The source and confidence information available.
-- The contradiction rules it knows about.
-- The reasoning rules that have been implemented.
-
-A contradiction checker can catch conflicts inside its own memory, but it cannot automatically prove that every claim matches the real world.
-
-## Wiki guide
-
-- [Getting Started](Getting-Started)
-- [How Prism-Ai Works](How-Prism-Ai-Works)
-- [Knowledge Graph and Memory](Knowledge-Graph-and-Memory)
-- [Truth Maintenance](Truth-Maintenance)
-- [World Model and Reasoning](World-Model-and-Reasoning)
-- [LLMs vs Neurosymbolic AI](LLMs-vs-Neurosymbolic-AI)
-- [Development Roadmap](Development-Roadmap)
-- [Metrics and Evaluation](Metrics-and-Evaluation)
-- [Known Limitations](Known-Limitations)
-- [Contributing](Contributing)
-- [FAQ](FAQ)
+Prism supports local models through Ollama and cloud providers listed in the current release documentation. With a local model, inference runs on your computer after setup; some retrieval and downloads may still need internet. Cloud requests send included content to the provider you configure. Review the [AI setup guide](https://github.com/DudeSquad999/Prism-Ai/blob/Main/docs/local-models.md) and provider terms before sending sensitive content.
 
 ## Project links
 
-- [Source code](https://github.com/DudeSquad999/Prism-Ai)
-- [Issues](https://github.com/DudeSquad999/Prism-Ai/issues)
-- [Pull requests](https://github.com/DudeSquad999/Prism-Ai/pulls)
-- Contact: [aakgaming2011@gmail.com](mailto:aakgaming2011@gmail.com)
+- [Source code and overview](https://github.com/DudeSquad999/Prism-Ai)
+- [Issues and bug reports](https://github.com/DudeSquad999/Prism-Ai/issues)
+- [Roadmap](Development-Roadmap)
+- [Contributing](Contributing)
+
+## Historical research notes
+
+Some wiki pages below document an earlier neurosymbolic-AI research direction. They are retained as historical notes, **not descriptions of the current Prism Chat and Prism Studio release**. See [Known Limitations](Known-Limitations) for current product caveats and the release notes for supported features.

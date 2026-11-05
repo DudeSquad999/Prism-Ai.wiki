@@ -1,5 +1,7 @@
 # Knowledge Graph and Memory
 
+> **Historical research note:** This page describes an earlier knowledge-graph research direction, not a feature claim about the current Prism Chat and Prism Studio release. See the [current product architecture](Architecture) and [release notes](https://github.com/DudeSquad999/Prism-Ai/blob/Main/CHANGELOG.md).
+
 Prism-Ai stores memory as a knowledge graph.
 
 A knowledge graph represents information as connected entities and relationships rather than as plain paragraphs of text.

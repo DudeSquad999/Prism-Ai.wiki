@@ -1,9 +1,5 @@
 ---
 
-Prism-Ai is an independent student project exploring neurosymbolic AI, knowledge graphs, truth maintenance, persistent memory, and explainable reasoning.
+Prism AI is an early-stage Windows research and writing workspace. See the [current release](https://github.com/DudeSquad999/Prism-Ai/releases/latest), [source code](https://github.com/DudeSquad999/Prism-Ai), [issues](https://github.com/DudeSquad999/Prism-Ai/issues), and [contribution guide](https://github.com/DudeSquad999/Prism-Ai/blob/Main/CONTRIBUTING.md).
 
-[Source Code](https://github.com/DudeSquad999/Prism-Ai) · [Report an Issue](https://github.com/DudeSquad999/Prism-Ai/issues) · [[Contributing]] · [[Development Roadmap]]
-
-Questions, feedback, ideas, or corrections? [Email me](mailto:aakgaming2011@gmail.com)
-
-> I use AI to help organize documentation because I am dyslexic. The project research, concepts, coding, and development work are my own.
+The neurosymbolic-AI and knowledge-graph articles in this wiki are historical research notes, not a description of the current Prism Chat and Prism Studio release.

@@ -1,5 +1,7 @@
 # How Prism-Ai Works
 
+> **Historical research note:** This page describes an earlier proposed neurosymbolic-AI design. It is not a description of the current Prism Chat and Prism Studio release. See the [current product architecture](Architecture) and [release notes](https://github.com/DudeSquad999/Prism-Ai/blob/Main/CHANGELOG.md).
+
 Prism-Ai is a neurosymbolic project. “Neuro” refers to language-model or machine-learning-style language understanding. “Symbolic” refers to explicit facts, rules, relationships, and logical checks.
 
 The system is designed to use the strengths of both approaches:

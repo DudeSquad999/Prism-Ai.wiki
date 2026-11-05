@@ -1,64 +1,41 @@
-# Frequently Asked Questions
+# Prism AI FAQ
 
-## What is Prism-Ai?
+## What is Prism AI?
 
-Prism-Ai is an early neurosymbolic AI project that combines language processing with explicit graph memory, contradiction detection, confidence tracking, and logical reasoning.
+Prism AI is an early-stage Windows research and writing workspace with two companion apps: Prism Chat for research projects and Markdown notes, and Prism Studio for LaTeX writing, references, and PDF workflows.
 
-## What does “neurosymbolic” mean?
+## Can I try Prism without installing it?
 
-It means combining two approaches:
+Yes. The [browser demo](https://dudesquad999.github.io/Prism-Ai/) runs without an account or download. It is a preview with fictional sources and scripted responses—not live AI, web search, or the full Windows apps.
 
-- **Neural or language-model methods** for understanding and generating natural language.
-- **Symbolic methods** for explicit facts, rules, relationships, graph queries, and logical checks.
+## How do I install Prism?
 
-## Is Prism-Ai a finished product?
+Download the Windows `.exe` from the [latest release](https://github.com/DudeSquad999/Prism-Ai/releases/latest). The [installation guide](https://github.com/DudeSquad999/Prism-Ai/blob/Main/docs/installation.md) has the full steps.
 
-No. It is an early working prototype and an active student project.
+## Which AI providers are supported?
 
-Some capabilities are already implemented or explored, while others are roadmap goals.
+The 3.1.0 release notes list Ollama for local models and Google Gemini, Anthropic, and OpenAI for cloud AI. Check the [release notes](https://github.com/DudeSquad999/Prism-Ai/blob/Main/CHANGELOG.md) for the version you use. Cloud-provider requests send the content you include to that provider.
 
-## Does Prism-Ai use a knowledge graph?
+## Does Prism work offline?
 
-Yes. The project uses or explores graph-based fact storage. Facts are represented as triples such as:
+Local model inference runs on your computer after Ollama and a model are set up. This does not make every feature offline: research retrieval, initial downloads, and some first-time PDF compilation setup may need internet. The browser demo is a local-only scripted preview and does not provide live AI.
 
-```text
-(Alex, follows_diet, Vegan)
-```
+## Does a demo reply mean that my model is connected?
 
-## Can Prism-Ai catch contradictions?
+No. Prism Chat may show offline demo behavior when live AI is unavailable. Follow the [Ollama setup guide](https://github.com/DudeSquad999/Prism-Ai/blob/Main/docs/local-models.md) and check for a provider connection error.
 
-It has early contradiction-detection and truth-maintenance ideas.
+## Are research answers or citations guaranteed to be correct?
 
-However, contradiction detection is difficult because facts can differ by time, context, source, or meaning. The system may identify possible conflicts, but it cannot guarantee perfect real-world correctness.
+No. AI answers and retrieved material can be incomplete, mismatched, or wrong. Review original sources, verify important claims, and inspect edits before using them in submitted or published work.
 
-## Does Prism-Ai learn without retraining?
+## Where is my content stored or sent?
 
-The project can update its graph-based memory without retraining a language model.
+The browser demo stores its workspace in that browser's local storage and does not upload project content. In the Windows apps, local-model inference runs on your computer; cloud AI requests are sent to the configured provider. See the [privacy and setup notes](https://github.com/DudeSquad999/Prism-Ai/blob/Main/docs/installation.md).
 
-That is different from changing the model’s core learned weights. Prism-Ai’s “learning” currently means updating explicit stored facts, confidence values, and graph relationships.
+## Can I use an Overleaf project?
 
-## Does Prism-Ai eliminate hallucinations?
+Prism Studio supports importing and exporting project ZIP files, including Overleaf-compatible projects. Review imported files and compile the document in your own setup.
 
-No. No system can guarantee that every generated response or extracted fact is correct.
+## How can I report a bug or contribute?
 
-The goal is to reduce certain errors by:
-
-- Storing explicit facts.
-- Recording sources and timestamps.
-- Checking for conflicts.
-- Separating direct facts from inferences.
-- Explaining why a conclusion was reached.
-
-## Can it run offline?
-
-An offline and portable version is a future goal.
-
-The long-term idea is to combine a small local language model with a local graph database and logic engine. This is still a roadmap item, not a guaranteed completed feature.
-
-## Can I contribute?
-
-Yes. See [Contributing](Contributing) and [Development Roadmap](Development-Roadmap).
-
-## How do I contact the creator?
-
-Email: [aakgaming2011@gmail.com](mailto:aakgaming2011@gmail.com)
+Search the [existing issues](https://github.com/DudeSquad999/Prism-Ai/issues) or open a new one with reproduction steps and non-sensitive details. See [Contributing](Contributing) before making a code change.

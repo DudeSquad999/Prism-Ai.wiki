@@ -1,5 +1,7 @@
 # World Model and Reasoning
 
+> **Historical research note:** This page describes an earlier proposed world-model direction, not a feature claim about the current Prism Chat and Prism Studio release. See the [current product architecture](Architecture) and [release notes](https://github.com/DudeSquad999/Prism-Ai/blob/Main/CHANGELOG.md).
+
 A future goal for Prism-Ai is a lightweight world model: a set of explicit rules and constraints that can evaluate whether an inferred fact is reasonable within the system’s current knowledge.
 
 ## What a world model means here

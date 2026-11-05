@@ -1,5 +1,7 @@
 # Truth Maintenance
 
+> **Historical research note:** This page describes an earlier proposed truth-maintenance design, not a capability claim about the current Prism Chat and Prism Studio release. See the [current product architecture](Architecture) and [release notes](https://github.com/DudeSquad999/Prism-Ai/blob/Main/CHANGELOG.md).
+
 Truth maintenance is the part of Prism-Ai that tries to keep its knowledge graph internally consistent.
 
 It does not magically determine universal truth. Instead, it tracks what the system currently believes, what evidence supports those beliefs, and what should happen when new information conflicts with old information.

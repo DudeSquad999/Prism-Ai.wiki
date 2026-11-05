@@ -1,38 +1,36 @@
-# Getting Started
+# Getting Started with Prism AI
 
-Welcome to Prism-Ai.
+Prism AI is a Windows research and writing workspace. **Prism Chat** helps organize research and Markdown notes; **Prism Studio** supports LaTeX writing and PDF compilation.
 
-Prism-Ai is an early student project exploring neurosymbolic AI: combining language understanding with knowledge graphs, fact extraction, contradiction detection, and explainable reasoning.
+## Explore before installing
 
-## What Prism-Ai does
+[Open the browser demo](https://dudesquad999.github.io/Prism-Ai/) to try a sample project, scripted chat, tasks, and an editable draft. The demo needs no account or download. Its source cards and replies are fictional examples; it does not connect to AI or search the web.
 
-The project is designed to:
+## Install the Windows apps
 
-- Extract facts from natural language.
-- Store facts as subject–relationship–object triples.
-- Keep facts in a knowledge graph.
-- Detect possible contradictions.
-- Track confidence, source, time, and active/inactive status.
-- Update graph memory without retraining a language model.
+1. Open the [latest Prism AI release](https://github.com/DudeSquad999/Prism-Ai/releases/latest).
+2. Download the Windows `.exe` installer from the release assets. Do not select the source-code ZIP or tar archive.
+3. Run the installer and follow its prompts.
+4. Open **Prism Chat** for research and Markdown work, or **Prism Studio** for LaTeX documents.
 
-## Main idea
+Follow the full [installation guide](https://github.com/DudeSquad999/Prism-Ai/blob/Main/docs/installation.md) if you need more detail or encounter a problem.
 
-Prism-Ai separates language understanding from memory and reasoning:
+## Configure AI
 
-```mermaid
-flowchart LR
-    A["User Input"] --> B["Language Processing"]
-    B --> C["Fact Extraction"]
-    C --> D["Truth Maintenance"]
-    D --> E[("Knowledge Graph")]
-    E --> F["Reasoning"]
-    F --> G["Natural-Language Response"]
-```
+For live AI, configure either a local model through [Ollama](https://github.com/DudeSquad999/Prism-Ai/blob/Main/docs/local-models.md) or an API key from a provider supported by the installed release. Do not assume Chat and Studio share configuration. A scripted/offline demo reply is not proof of a live connection.
 
-## Where to go next
+## Follow a simple workflow
 
-- [[How Prism-Ai Works]]
-- [[Knowledge Graph and Memory]]
-- [[Truth Maintenance]]
-- [[Development Roadmap]]
-- [[Known Limitations]]
+1. Create a research project in Chat and keep its question focused.
+2. Review retrieved source material yourself; confirm important claims against the original sources.
+3. Organize your notes and outline in Markdown.
+4. Develop the paper or presentation in Studio, inspect suggested edits, and compile the PDF.
+
+## Next steps
+
+- [Prism AI home](Home)
+- [Current release notes](https://github.com/DudeSquad999/Prism-Ai/blob/Main/CHANGELOG.md)
+- [Research workflow guide](https://github.com/DudeSquad999/Prism-Ai/blob/Main/docs/research-workflow.md)
+- [LaTeX workflow guide](https://github.com/DudeSquad999/Prism-Ai/blob/Main/docs/latex-workflow.md)
+- [FAQ](FAQ)
+- [Report a problem](https://github.com/DudeSquad999/Prism-Ai/issues)

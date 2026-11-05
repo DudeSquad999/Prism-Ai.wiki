@@ -1,5 +1,7 @@
 # Metrics and Evaluation
 
+> **Historical research note:** This page proposes evaluation ideas for an earlier neurosymbolic-AI direction. These metrics are not a report of current Prism Chat or Prism Studio test results. See the [current release notes](https://github.com/DudeSquad999/Prism-Ai/blob/Main/CHANGELOG.md) for shipped changes.
+
 Prism-Ai needs measurable tests to show whether the system is improving.
 
 The project is not only about making a system that looks impressive in a demo. It should also be tested for extraction quality, graph consistency, reasoning quality, response grounding, and performance.

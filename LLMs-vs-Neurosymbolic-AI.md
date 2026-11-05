@@ -1,5 +1,7 @@
 # LLMs vs Neurosymbolic AI
 
+> **Historical research note:** This page discusses an earlier research direction; it does not describe the current Prism Chat and Prism Studio architecture or shipped features. See the [current product architecture](Architecture).
+
 This page explains the high-level difference between large language models and the kind of neurosymbolic architecture Prism-Ai is exploring.
 
 ## What is a language model?

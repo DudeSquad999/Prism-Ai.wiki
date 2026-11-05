@@ -1,5 +1,7 @@
 # How Prism-Ai Works
 
+> **Historical research note:** This page describes an earlier proposed neurosymbolic-AI design. It is not an architecture or feature description for the current Prism Chat and Prism Studio release. See the [current product architecture](Architecture) and [release notes](https://github.com/DudeSquad999/Prism-Ai/blob/Main/CHANGELOG.md).
+
 Prism-Ai is a neurosymbolic AI project. It combines a language-processing side with a logic-and-memory side.
 
 The language side reads user input and turns it into possible facts. The logic side stores those facts, checks for conflicts, tracks confidence, and uses graph relationships to reason about them.

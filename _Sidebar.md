@@ -1,17 +1,29 @@
-## Prism-Ai Wiki
+## Prism AI Wiki
 
 - [[Home]]
-- [[Getting Started]]
+- [[Getting Started|Getting Started]]
+- [[Architecture]]
+- [[FAQ]]
+- [[Development Roadmap]]
+- [[Contributing]]
+
+## Current product guides
+
+- [Installation](https://github.com/DudeSquad999/Prism-Ai/blob/Main/docs/installation.md)
+- [Research workflow](https://github.com/DudeSquad999/Prism-Ai/blob/Main/docs/research-workflow.md)
+- [LaTeX workflow](https://github.com/DudeSquad999/Prism-Ai/blob/Main/docs/latex-workflow.md)
+- [Ollama and local models](https://github.com/DudeSquad999/Prism-Ai/blob/Main/docs/local-models.md)
+- [Browser demo](https://github.com/DudeSquad999/Prism-Ai/blob/Main/docs/browser-demo.md)
+
+## Historical research notes
+
 - [[How Prism-Ai Works]]
 - [[Knowledge Graph and Memory]]
 - [[Truth Maintenance]]
 - [[World Model and Reasoning]]
 - [[LLMs vs Neurosymbolic AI]]
-- [[Development Roadmap]]
 - [[Metrics and Evaluation]]
 - [[Known Limitations]]
-- [[Contributing]]
-- [[FAQ]]
 
 ## Project Links
 

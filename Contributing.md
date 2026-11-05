@@ -1,124 +1,28 @@
-# Contributing to Prism-Ai
+# Contributing to Prism AI
 
-Thanks for being interested in Prism-Ai.
-
-This is a student-built project exploring neurosymbolic AI, graph memory, contradiction detection, and explainable reasoning. Helpful feedback is welcome, especially feedback that is respectful, specific, and grounded in examples.
-
-## Ways to help
-
-### Beginner-friendly
-
-- Improve documentation.
-- Fix spelling, wording, or formatting.
-- Write unit tests.
-- Create example inputs and expected outputs.
-- Report bugs with clear reproduction steps.
-- Identify unclear explanations or missing documentation.
-
-### Intermediate
-
-- Improve extraction logic.
-- Add graph-query helpers.
-- Improve confidence handling.
-- Add temporal fact support.
-- Optimize existing graph operations.
-- Build test datasets for contradictions and edge cases.
-
-### Advanced
-
-- Design truth-maintenance strategies.
-- Build a rule engine.
-- Implement forward or backward chaining.
-- Improve entity linking and coreference resolution.
-- Research persistent graph storage.
-- Benchmark performance at larger graph sizes.
-- Design explainability and provenance systems.
+Thanks for helping improve Prism AI. The project is an early-stage Windows research and writing workspace; contributions that make its current workflows clearer, more reliable, accessible, and trustworthy are especially useful.
 
 ## Before you start
 
-1. Search existing issues and pull requests.
-2. Read the [Development Roadmap](Development-Roadmap).
-3. Read [Known Limitations](Known-Limitations).
-4. Open an issue before starting a large feature if possible.
-5. Keep pull requests focused.
+1. Read the repository's [contribution guide](https://github.com/DudeSquad999/Prism-Ai/blob/Main/CONTRIBUTING.md) and [security policy](https://github.com/DudeSquad999/Prism-Ai/blob/Main/SECURITY.md).
+2. Search [open issues](https://github.com/DudeSquad999/Prism-Ai/issues) to avoid duplicating work.
+3. For a substantial or user-visible change, open an issue first to discuss the need and scope.
+4. Do not include API keys, private research, personal data, or sensitive files in issues or pull requests.
 
-## Reporting a bug
+## Helpful contributions
 
-Please include:
+- Reproduce and report a specific bug with steps, expected behavior, actual behavior, and relevant sanitized error details.
+- Improve a user guide and verify each instruction against the current release.
+- Improve accessibility, keyboard use, or responsive behavior.
+- Add focused tests for a real bug or supported workflow.
+- Make a small, well-scoped reliability or usability improvement.
 
-```md
-## Description
+## Keep claims grounded
 
-What happened?
+Do not describe the browser demo as live AI or web search. Do not describe experimental or historical research notes as shipped product features. Check the current [release notes](https://github.com/DudeSquad999/Prism-Ai/blob/Main/CHANGELOG.md) before documenting supported behavior.
 
-## Expected behavior
+## Submit a change
 
-What should have happened?
+Fork the repository, create a focused branch, make and test the change, then open a pull request describing the user problem and how you verified the fix. Follow the formatting and test commands in the repository's contribution guide.
 
-## Steps to reproduce
-
-1. 
-2. 
-3. 
-
-## Input text
-
-```text
-Paste the input here.
-```
-
-## Actual output
-
-```text
-Paste the output here.
-```
-
-## Expected output
-
-```text
-Paste the expected output here.
-```
-
-## Environment
-
-- Operating system:
-- Python version:
-- Prism-Ai commit or version:
-- Relevant dependency versions:
-```
-
-## Pull request checklist
-
-Before opening a pull request:
-
-- [ ] My change is focused on one problem or feature.
-- [ ] I tested the change locally.
-- [ ] I added or updated tests where appropriate.
-- [ ] I updated relevant documentation.
-- [ ] I did not commit API keys, passwords, tokens, or private data.
-- [ ] I explained why the change is needed.
-- [ ] I included before-and-after examples when relevant.
-- [ ] I considered how the change affects facts, confidence, provenance, and contradictions.
-
-## Code standards
-
-Please aim for code that is:
-
-- Readable.
-- Clearly named.
-- Tested.
-- Documented when logic is not obvious.
-- Careful with user data and stored memories.
-- Honest about uncertainty and failure cases.
-
-## Project values
-
-Prism-Ai values:
-
-- Curiosity.
-- Transparency.
-- Privacy.
-- Honest evaluation.
-- Explainability.
-- Constructive feedback.
-- Learning in public.
+Feedback and corrections are welcome through [GitHub Issues](https://github.com/DudeSquad999/Prism-Ai/issues).

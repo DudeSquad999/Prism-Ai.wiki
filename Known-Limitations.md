@@ -1,5 +1,7 @@
 # Known Limitations
 
+> **Historical research note:** The fact-extraction and graph limitations below refer to an earlier research prototype and do not describe the current Prism Chat and Prism Studio release. For current limitations, see the [browser demo guide](https://github.com/DudeSquad999/Prism-Ai/blob/Main/docs/browser-demo.md), [installation guide](https://github.com/DudeSquad999/Prism-Ai/blob/Main/docs/installation.md), and [release notes](https://github.com/DudeSquad999/Prism-Ai/blob/Main/CHANGELOG.md).
+
 Prism-Ai is an early working prototype and research project. It has important limitations that are being worked on.
 
 ## Fact extraction can be wrong
